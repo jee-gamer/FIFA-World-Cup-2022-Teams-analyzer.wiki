@@ -5,8 +5,11 @@
 source of data: https://www.kaggle.com/datasets/swaptr/fifa-world-cup-2022-statistics?select=team_data.csv
 
 STEPS:
-1. Clone this repo into your python IDE
-2. Run the "main.py" file
+1. Clone this repo into your python IDE `$ git clone https://github.com/jee-gamer/FIFA-World-Cup-2022-Teams-analyzer.git Year1_Project`
+2. Cd into the directory `$ cd Year1_Project`
+3. Create a virtualenv `$ python -m venv .venv`
+4. Activate the virtualenv and run `$ pip install -r requirements.txt`
+5. Run the application: `$ python main.py`
 
 You can change pages in the top left corner, there are 4 pages total.
 
