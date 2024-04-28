@@ -1,10 +1,10 @@
-# Required python version >= 3.9
+## Required python version >= 3.9
 
-# Required Data is in the "Data" folder
+## Required Data is in the "Data" folder
 
 source of data: https://www.kaggle.com/datasets/swaptr/fifa-world-cup-2022-statistics?select=team_data.csv
 
-STEPS:
+# STEPS:
 1. Clone this repo into your python IDE `$ git clone https://github.com/jee-gamer/FIFA-World-Cup-2022-Teams-analyzer.git Year1_Project`
 2. Cd into the directory `$ cd Year1_Project`
 3. Create a virtualenv `$ python -m venv .venv`
