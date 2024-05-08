@@ -3,7 +3,7 @@
 
 ## Sequence diagram<br>
 The application is already initialized.<br>
-The action in this Sequence diagram is as follow<br>
+The action in this Sequence diagram is as follow:<br>
 1. Select the first Combobox in the Relationship page (which is the default page)
 and change it to "assists"
 2. That's all
