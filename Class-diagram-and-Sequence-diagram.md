@@ -1,7 +1,7 @@
-## Class diagram:
+## Class diagram
 ![image](https://github.com/jee-gamer/FIFA-World-Cup-2022-Teams-analyzer/assets/18631922/fa4a5e8e-e925-43ba-be7c-d04fd3adfcf2)
 
-## Sequence diagram:<br>
+## Sequence diagram<br>
 The application is already initialized.<br>
 The action in this Sequence diagram is as follow<br>
 1. Select the first Combobox in the Relationship page (which is the default page)
